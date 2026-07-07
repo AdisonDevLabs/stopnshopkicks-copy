@@ -1,11 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  /* Default: Shoe World Theme */
-  --theme-primary: #E5FF00;
-  --theme-primary-hover: #E2E8F0;
-  --theme-accent: #FF4D00;
-  --theme-bg-dark: #F8FAFC;
+  --theme-primary: #0F172A;
+  --theme-primary-hover: #1E293B;
+
+  --theme-accent: #F59E0B;
+
+  --theme-bg-dark: #020617;
   --theme-bg-card: #FFFFFF;
 }
 
