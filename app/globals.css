@@ -1,12 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --theme-primary: #0F172A;
-  --theme-primary-hover: #1E293B;
-
+  --theme-primary: #1D4ED8;
+  --theme-primary-hover: #1E40AF;
   --theme-accent: #F59E0B;
-
-  --theme-bg-dark: #020617;
+  --theme-bg-dark: #F8FAFC;
   --theme-bg-card: #FFFFFF;
 }
 
