@@ -55,7 +55,7 @@ export default function Home() {
             className="hero-image object-cover scale-[1.15]"
           />
           {/* Light Overlay for readability */}
-          <div className="absolute inset-0 bg-white/50 bg-gradient-to-t from-slate-50 via-transparent to-slate-50/60" />
+          <div className="absolute inset-0 bg-white/0 bg-gradient-to-t from-slate-50 via-transparent to-slate-50/60" />
         </div>
 
         <motion.div 

@@ -23,7 +23,9 @@ export const brand = {
     badge: "20.3K Likes on TikTok ⚡", //[cite: 8]
     headlineTop: "STEP INTO", //[cite: 8]
     headlineHighlight: "FRESH KICKS", //[cite: 8]
-    backgroundImage: "/2.png", //[cite: 8]
+    backgroundImage: "/8bd0de8574da3aa1eb6b5f686252729b.jpg", //[cite: 8]
+    backgroundImageLeft: "/8bd0de8574da3aa1eb6b5f686252729b (1).jpg",
+    backgroundImageRight: "/8bd0de8574da3aa1eb6b5f686252729b (1)~2.jpg",
     ctaPrimary: "Order on WhatsApp", //[cite: 8]
     ctaSecondary: "Shop Collection", //[cite: 8]
   },
